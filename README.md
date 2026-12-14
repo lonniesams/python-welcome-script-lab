@@ -23,9 +23,9 @@ Example:
 
 ```
 Hello!
-What is your name?Lonnie
-what is your new job title?Developer
-Good evening Lonnie , We are happy to have you onboard as a Developer
+What is your name? Leo
+what is your new job title? Developer
+Good evening Leo , We are happy to have you onboard as a Developer
 ```
 
 ## Concepts practiced
